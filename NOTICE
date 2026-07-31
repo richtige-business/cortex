@@ -1,0 +1,89 @@
+NOTICE
+
+Cortex is licensed under the MIT License (see LICENSE) for its original
+scaffold and capabilities. Nine of its nineteen capabilities are adapted from
+eight third-party repositories and are distributed here under those
+repositories' own licences, not under Cortex's MIT licence. Each imported
+capability's `SKILL.md` frontmatter carries a `source:` field pointing at the
+exact upstream path it was adapted from.
+
+Licences below were confirmed against the GitHub API for each repository on
+2026-07-31. One section per upstream repository still shipping in this
+build, derived from the `source:` field of every capability under
+`capabilities/`.
+
+--------------------------------------------------------------------------
+
+## claude-office-skills/skills
+Repository:   https://github.com/claude-office-skills/skills
+Licence:      MIT
+Capabilities: data.analysis
+
+--------------------------------------------------------------------------
+
+## hoodini/logan-cli
+Repository:   https://github.com/hoodini/logan-cli
+Licence:      Apache License 2.0 (Apache-2.0)
+Capabilities: dreaming.reflect
+
+The Apache License, Version 2.0 requires that attribution notices from the
+original work be preserved. This section is that attribution: the
+`dreaming.reflect` capability's body is adapted from the `self-improve` skill
+in hoodini/logan-cli and remains subject to the Apache License, Version 2.0
+(http://www.apache.org/licenses/LICENSE-2.0), copyright the respective
+authors of that repository.
+
+--------------------------------------------------------------------------
+
+## affaan-m/ECC
+Repository:   https://github.com/affaan-m/ECC
+Licence:      MIT
+Capabilities: email.ops, research.ops
+
+--------------------------------------------------------------------------
+
+## mkurman/zorai
+Repository:   https://github.com/mkurman/zorai
+Licence:      MIT
+Capabilities: recruiting.ops
+
+--------------------------------------------------------------------------
+
+## mattpocock/skills
+Repository:   https://github.com/mattpocock/skills
+Licence:      MIT
+Capabilities: research
+
+--------------------------------------------------------------------------
+
+## Hainrixz/claude-seo-ai
+Repository:   https://github.com/Hainrixz/claude-seo-ai
+Licence:      MIT
+Capabilities: seo.social
+
+--------------------------------------------------------------------------
+
+## KirKruglov/claude-skills-kit
+Repository:   https://github.com/KirKruglov/claude-skills-kit
+Licence:      MIT
+Capabilities: standup.brief
+
+--------------------------------------------------------------------------
+
+## christophacham/agent-skills-library
+Repository:   https://github.com/christophacham/agent-skills-library
+Licence:      MIT
+Capabilities: testing.qa
+
+--------------------------------------------------------------------------
+
+For MIT-licensed repositories above, the MIT licence text is the same
+permissive grant reproduced in this repository's own LICENSE file; consult
+each repository's LICENSE for its specific copyright holder. For
+hoodini/logan-cli, consult the repository's LICENSE for the full Apache-2.0
+text and any NOTICE file it publishes.
+
+The remaining ten capabilities in this repository (`bottleneck-scan`,
+`brain-setup`, `cortex-check`, `dreaming`, `ingest`, `memory-keeper`,
+`onboarding`, `shell-ops`, `skill.creator`, `web-search`) are original to this
+product and carry no upstream `source:` field.

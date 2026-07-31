@@ -1,0 +1,18 @@
+# Local-only registrations and private brains — the *.local.md convention
+*.local.md
+*.local.json
+
+# Credentials never belong in the repo
+*.credentials.md
+*.credentials.local.md
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Editor / tooling
+node_modules/
+.venv/
+__pycache__/
